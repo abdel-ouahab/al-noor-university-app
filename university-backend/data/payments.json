@@ -1,0 +1,42 @@
+[
+  {
+    "id": "pay-001",
+    "studentId": "student-001",
+    "amount": 20000,
+    "note": "دفع جزئي - الدفعة الأولى",
+    "paidAt": "2025-08-20T10:00:00.000Z",
+    "recordedBy": "admin-001"
+  },
+  {
+    "id": "pay-002",
+    "studentId": "student-002",
+    "amount": 33000,
+    "note": "دفع كامل",
+    "paidAt": "2025-08-21T14:00:00.000Z",
+    "recordedBy": "admin-001"
+  },
+  {
+    "id": "pay-6a08d16f",
+    "studentId": "student-001",
+    "amount": 20000,
+    "note": "",
+    "paidAt": "2026-03-08T21:24:58.591Z",
+    "recordedBy": "admin-001"
+  },
+  {
+    "id": "pay-632291f7",
+    "studentId": "student-001",
+    "amount": 1000,
+    "note": "",
+    "paidAt": "2026-03-10T14:52:52.361Z",
+    "recordedBy": "admin-001"
+  },
+  {
+    "id": "pay-28353168",
+    "studentId": "student-003",
+    "amount": 10000,
+    "note": "",
+    "paidAt": "2026-03-10T14:54:52.966Z",
+    "recordedBy": "admin-001"
+  }
+]

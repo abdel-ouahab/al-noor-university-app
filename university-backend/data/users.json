@@ -1,0 +1,50 @@
+[
+  {
+    "id": "admin-001",
+    "name": "مدير النظام",
+    "email": "admin@univ.dz",
+    "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+    "role": "admin",
+    "createdAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "student-001",
+    "name": "أحمد بوعلام",
+    "email": "ahmed@univ.dz",
+    "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+    "role": "student",
+    "createdAt": "2025-01-10T00:00:00.000Z"
+  },
+  {
+    "id": "student-002",
+    "name": "فاطمة زهرة",
+    "email": "fatima@univ.dz",
+    "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+    "role": "student",
+    "createdAt": "2025-01-11T00:00:00.000Z"
+  },
+  {
+    "id": "student-003",
+    "name": "يوسف بن علي",
+    "email": "youssef@univ.dz",
+    "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+    "role": "student",
+    "createdAt": "2025-01-12T00:00:00.000Z"
+  },
+  {
+    "id": "student-d26ee07b",
+    "name": "فلاق مصطفى",
+    "email": "moustapha@univ.dz",
+    "password": "$2a$10$n3GRjjSaRADFehuiNp9JX.s8YPF9QEB8BLKFCIiu9ocb7s66azdty",
+    "role": "student",
+    "createdAt": "2026-03-10T14:46:24.278Z"
+  },
+  {
+    "id": "student-cbc35a73",
+    "name": "بوحجر عبدالوهاب",
+    "email": "wahab@univ.dz",
+    "password": "$2a$10$e60FUFvwDU0naAXJY60bi.yZr1GZ9ea3K8np.lZQAhcG6ro1Tc3na",
+    "role": "student",
+    "createdAt": "2026-03-10T14:55:33.658Z"
+  }
+]

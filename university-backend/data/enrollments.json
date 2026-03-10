@@ -1,0 +1,50 @@
+[
+  {
+    "id": "enroll-001",
+    "studentId": "student-001",
+    "courseId": "CS101",
+    "enrolledAt": "2025-08-15T10:00:00.000Z"
+  },
+  {
+    "id": "enroll-002",
+    "studentId": "student-001",
+    "courseId": "MATH201",
+    "enrolledAt": "2025-08-15T10:05:00.000Z"
+  },
+  {
+    "id": "enroll-003",
+    "studentId": "student-002",
+    "courseId": "CS101",
+    "enrolledAt": "2025-08-16T09:00:00.000Z"
+  },
+  {
+    "id": "enroll-004",
+    "studentId": "student-002",
+    "courseId": "DB301",
+    "enrolledAt": "2025-08-16T09:10:00.000Z"
+  },
+  {
+    "id": "enroll-005",
+    "studentId": "student-003",
+    "courseId": "NET401",
+    "enrolledAt": "2025-08-17T11:00:00.000Z"
+  },
+  {
+    "id": "enroll-02bf1ec7",
+    "studentId": "student-001",
+    "courseId": "NET401",
+    "enrolledAt": "2026-03-09T00:52:57.072Z"
+  },
+  {
+    "id": "enroll-829b27c3",
+    "studentId": "student-cbc35a73",
+    "courseId": "Info04",
+    "enrolledAt": "2026-03-10T14:55:57.689Z"
+  },
+  {
+    "id": "enroll-99365619",
+    "studentId": "student-cbc35a73",
+    "courseId": "CS101",
+    "enrolledAt": "2026-03-10T14:56:08.583Z"
+  }
+]
